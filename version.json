@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 1.2,
+  "versionName": "1.2",
   "mandatory": true,
   "apkUrl": "https://github.com/anishmolla/Last-Light-/releases/latest/download/LastLight.apk",
   "releaseNotes": "Added new horror suspense, ghost eyes, ghost cross-wall, monster kill, and match win sound effects, plus daily automatic GitHub update checks."
